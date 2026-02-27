@@ -866,7 +866,7 @@ button {
 
   .header-container {
     height: 72px;
-    padding: 0;
+    padding: 0 16px;
   }
 
   .header-logo {
