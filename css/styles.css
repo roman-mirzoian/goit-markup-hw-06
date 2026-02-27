@@ -456,6 +456,10 @@ button {
   color: var(--color-white);
 }
 
+.footer-subscribe-label {
+  width: 100%;
+}
+
 .footer-subscribe-form {
   display: flex;
   flex-direction: column;
@@ -974,8 +978,7 @@ button {
   }
 
   .team-item {
-    width: calc((100% - 24px) / 2);
-    max-width: 100%;
+    width: 264px;
   }
 
   .portfolio-list {
@@ -1019,8 +1022,12 @@ button {
     gap: 24px;
   }
 
-  .footer-subscribe-input {
+  .footer-subscribe-label {
     max-width: 264px;
+  }
+
+  .footer-subscribe-input {
+    max-width: 100%;
   }
 
   .modal {
@@ -1044,6 +1051,7 @@ button {
 @media (min-width: 768px) and (max-width: 1157.98px) {
   .footer-container {
     row-gap: 72px;
+    justify-content: center;
   }
 
   .footer-subscribe-wrap {
