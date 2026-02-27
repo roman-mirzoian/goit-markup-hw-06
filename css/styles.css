@@ -779,8 +779,8 @@ button {
   position: absolute;
   top: 24px;
   right: 24px;
-  width: 24px;
-  height: 24px;
+  width: 32px;
+  height: 32px;
   border-radius: 50%;
   border: 1px solid rgba(0, 0, 0, 0.1);
   background-color: var(--color-cornflower);
@@ -836,11 +836,14 @@ button {
   font-size: 36px;
   line-height: 1.11;
   color: var(--color-iris);
+  white-space: nowrap;
 }
 
 .mobile-menu-social-list {
   display: flex;
-  gap: 56px;
+  width: 100%;
+  justify-content: space-between;
+  gap: 24px;
 }
 
 @media (max-width: 427.98px) {
