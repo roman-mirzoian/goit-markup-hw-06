@@ -1027,6 +1027,10 @@ button {
   }
 
   .footer-subscribe-input {
+    width: 264px;
+  }
+
+  .footer-subscribe-input {
     max-width: 100%;
   }
 
@@ -1086,7 +1090,7 @@ button {
 
   .hero {
     padding: 188px 0;
-    max-width: 1440px;
+    max-width: 100%;
     background-image: linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
       url('../images/01-hero/hero-desktop-1x.jpg');
   }
@@ -1160,6 +1164,10 @@ button {
   .footer-subscribe-wrap {
     margin-left: 80px;
     width: auto;
+  }
+
+  .footer-subscribe-label {
+    max-width: 264px;
   }
 }
 
